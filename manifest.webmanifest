@@ -1,0 +1,17 @@
+{
+  "name": "Casa in Ordine",
+  "short_name": "Casa in Ordine",
+  "start_url": "./Casa%205.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f3ee",
+  "theme_color": "#20392d",
+  "icons": [
+    {
+      "src": "./B967C45F-3E35-48E4-9B72-E25B6B02DD65.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
